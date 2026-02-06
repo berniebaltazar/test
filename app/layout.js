@@ -3,6 +3,7 @@ export const metadata = {
   description: 'A simple Next.js Hello World application',
 };
 
+// test only
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
